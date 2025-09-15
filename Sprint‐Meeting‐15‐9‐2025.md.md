@@ -62,19 +62,15 @@ ORM là một kỹ thuật lập trình cho phép bạn làm việc với cơ s�
 * Bước 1: key generate
 ```
 php artisam key:generate
-   INFO  Application key set successfully.  
 ```
 * Bước 2: migrate
 ```
 php artisan migrate
-   INFO  Running migrations.  
-  2025_09_15_011318_create_books_table ................................................................................................. 6.74ms DONE
 ```
 * Bước 3: db:seed
 Dữ liệu trong databaseseeder
 ```
 php artisan db:seed
-   INFO  Seeding database.  
 ```
 
 # Review
