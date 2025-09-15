@@ -57,3 +57,53 @@ return new class extends Migration
 
 # User story 9: ORM
 ORM là một kỹ thuật lập trình cho phép bạn làm việc với cơ sở dữ liệu quan hệ (như MySQL, PostgreSQL, SQL Server…) bằng cách sử dụng các đối tượng trong ngôn ngữ lập trình thay vì phải viết các câu lệnh SQL thủ công.
+
+## Thực hiện
+* Bước 1: key generate
+```
+php artisam key:generate
+   INFO  Application key set successfully.  
+```
+* Bước 2: migrate
+```
+php artisan migrate
+   INFO  Running migrations.  
+  2025_09_15_011318_create_books_table ................................................................................................. 6.74ms DONE
+```
+* Bước 3: db:seed
+Dữ liệu trong databaseseeder
+```
+php artisan db:seed
+   INFO  Seeding database.  
+```
+
+# Review
+
+## Read Controller
+```
+public function book(){
+        //Read in CRUD
+        $books = Book::All();
+        return view('books', compact('books'));
+    }
+```
+## View 
+```
+<div>
+    {{ $books }}
+    <p>===========================================</p>
+    @foreach($books as $book)
+        <div class="row">
+            {{$book->bookID}}
+        </div>
+        <div class="row">
+            {{$book->bookName}}
+        </div>
+        <div class="row">
+            {{$book->NXB}}
+        </div>
+    @endforeach
+</div>
+```
+# Screenshot
+
